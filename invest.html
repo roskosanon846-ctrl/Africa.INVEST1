@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investir</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Tableau de bord</a></li>
+                <li><a href="invest.html">Investir</a></li>
+                <li><a href="withdraw.html">Retirer</a></li>
+                <li><a href="history.html">Historique</a></li>
+                <li><a href="referral.html">Parrainage</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="logout.php">Déconnexion</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Investir</h1>
+        <form action="invest.php" method="POST">
+            <input type="number" name="amount" placeholder="Montant à investir" required>
+            <select name="payment_method" required>
+                <option value="">Choisir un mode de paiement</option>
+                <option value="orange">Orange Money</option>
+                <option value="mtn">MTN</option>
+                <option value="moov">Moov</option>
+                <option value="wave">Wave</option>
+                <option value="crypto">Crypto</option>
+            </select>
+            <button type="submit">Investir</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Investissement Journalier. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
